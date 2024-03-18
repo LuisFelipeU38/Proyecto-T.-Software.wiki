@@ -6,8 +6,8 @@
                2. David Londono Sanchez 
                3. Julio Cesar Posada
 
-**[Entregable](link) Entregable**
+**[Entregable](link) Índice**
 
-**[Guía estilo de programación](link) Guía estilo de programación**
+**[Guía estilo de programación](link)**
 
-**[Reglas de programación](link) Reglas de programación**
+**[Reglas de programación](link)**
