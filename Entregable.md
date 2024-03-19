@@ -10,21 +10,21 @@ Una tienda de videojuegos implementado a nivel básico en Django puede tener un 
 
 Algunos actores involucrados en el desarrollo de este proyecto:
 
-   - Desarrollador: La persona o equipo responsable de crear y mantener la aplicación de la tienda de videojuegos en Django. Este actor diseña la 
-   arquitectura, implementa las características y realiza la programación necesaria para que la tienda funcione correctamente.
+  - Desarrollador: La persona o equipo responsable de crear y mantener la aplicación de la tienda de videojuegos en Django. Este actor diseña la 
+  arquitectura, implementa las características y realiza la programación necesaria para que la tienda funcione correctamente.
 
-    - Administrador del sitio: Este actor es responsable de administrar y mantener el contenido del sitio web, como la adición, modificación o 
-    eliminación de productos, gestión de categorías, actualización de precios, etc. Puede ser el propietario de la tienda de videojuegos o un empleado 
-    designado para esta tarea.
+  - Administrador del sitio: Este actor es responsable de administrar y mantener el contenido del sitio web, como la adición, modificación o 
+  eliminación de productos, gestión de categorías, actualización de precios, etc. Puede ser el propietario de la tienda de videojuegos o un empleado 
+  designado para esta tarea.
 
-    - Usuario Registrado: Los usuarios registrados son aquellos que han creado una cuenta en la tienda de videojuegos. Tienen acceso a funcionalidades 
-    adicionales, como la capacidad de guardar información de pago, ver el historial de pedidos, etc.
+  - Usuario Registrado: Los usuarios registrados son aquellos que han creado una cuenta en la tienda de videojuegos. Tienen acceso a funcionalidades 
+  adicionales, como la capacidad de guardar información de pago, ver el historial de pedidos, etc.
 
-    - Usuario Anónimo: Los usuarios anónimos son aquellos que visitan la tienda de videojuegos sin iniciar sesión. Aunque no pueden acceder a todas las 
-    funcionalidades de los usuarios registrados, aún pueden navegar por el catálogo de productos y realizar compras.
+  - Usuario Anónimo: Los usuarios anónimos son aquellos que visitan la tienda de videojuegos sin iniciar sesión. Aunque no pueden acceder a todas las 
+  funcionalidades de los usuarios registrados, aún pueden navegar por el catálogo de productos y realizar compras.
 
-    - Proveedor de Videojuegos: En algunos casos, puede haber un actor externo que proporciona los videojuegos para la tienda. Esto podría implicar la 
-    integración con Apis de proveedores de videojuegos para obtener información sobre los productos, precios, etc.
+  - Proveedor de Videojuegos: En algunos casos, puede haber un actor externo que proporciona los videojuegos para la tienda. Esto podría implicar la 
+  integración con Apis de proveedores de videojuegos para obtener información sobre los productos, precios, etc.
 
 * Diagrama de clases:
 * Diagrama de arquitectura:
