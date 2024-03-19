@@ -6,9 +6,19 @@
 
 * Modelo verbal definitivo:
 
-Una tienda de videojuegos implementado a nivel básico en Django puede tener un alcance significativo, tanto en términos de aprendizaje como en la posibilidad de expandirlo y mejorar su funcionalidad con el tiempo. Este proyecto brindará una sólida comprensión de cómo trabajar con Django, incluyendo la creación y configuración de modelos, vistas, URL y plantillas. Se aprenderá cómo interactuar con la base de datos, manejar formularios y crear una aplicación web funcional desde cero. Implementar una tienda de videojuegos dará la oportunidad de practicar las operaciones CRUD (Crear, Leer, Actualizar, Eliminar) en Django. 
+Una tienda de videojuegos implementado a nivel básico en Django puede tener un alcance significativo, tanto en términos de aprendizaje como en la posibilidad de expandirlo y mejorar su funcionalidad con el tiempo. Este proyecto brindará una sólida comprensión de cómo trabajar con Django, incluyendo la creación y configuración de modelos, vistas, URL y plantillas. Se aprenderá cómo interactuar con la base de datos, manejar formularios y crear una aplicación web funcional desde cero. Implementar una tienda de videojuegos dará la oportunidad de practicar las operaciones CRUD (Crear, Leer, Actualizar, Eliminar) en Django. En resumen, el proyecto puede tener un alcance considerable en términos de aprendizaje y desarrollo de habilidades, y puede servir como una excelente base para futuros proyectos.
 
-En resumen, el proyecto puede tener un alcance considerable en términos de aprendizaje y desarrollo de habilidades, y puede servir como una excelente base para futuros proyectos.
+Algunos actores involucrados en el desarrollo de este proyecto:
+
+*Desarrollador: La persona o equipo responsable de crear y mantener la aplicación de la tienda de videojuegos en Django. Este actor diseña la arquitectura, implementa las características y realiza la programación necesaria para que la tienda funcione correctamente.
+
+*Administrador del sitio: Este actor es responsable de administrar y mantener el contenido del sitio web, como la adición, modificación o eliminación de productos, gestión de categorías, actualización de precios, etc. Puede ser el propietario de la tienda de videojuegos o un empleado designado para esta tarea.
+
+*Usuario Registrado: Los usuarios registrados son aquellos que han creado una cuenta en la tienda de videojuegos. Tienen acceso a funcionalidades adicionales, como la capacidad de guardar información de pago, ver el historial de pedidos, etc.
+
+*Usuario Anónimo: Los usuarios anónimos son aquellos que visitan la tienda de videojuegos sin iniciar sesión. Aunque no pueden acceder a todas las funcionalidades de los usuarios registrados, aún pueden navegar por el catálogo de productos y realizar compras.
+
+*Proveedor de Videojuegos: En algunos casos, puede haber un actor externo que proporciona los videojuegos para la tienda. Esto podría implicar la integración con Apis de proveedores de videojuegos para obtener información sobre los productos, precios, etc.
 
 * Diagrama de clases:
 * Diagrama de arquitectura:
