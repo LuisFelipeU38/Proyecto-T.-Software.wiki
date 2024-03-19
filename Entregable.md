@@ -35,6 +35,11 @@ Algunos beneficios:
    fluida y satisfactoria para todos los usuarios.
 
 * Diagrama de clases:
+
+[![image.png](https://i.postimg.cc/JztCJzBD/image.png)](https://postimg.cc/FYt6XmpN)
+
 * Diagrama de arquitectura:
+
+[![image34.png](https://i.postimg.cc/bN7906Zx/image34.png)](https://postimg.cc/VdFtmWBv)
 
 **Volver a la wiki [Home](https://github.com/LuisFelipeU38/Proyecto-T.-Software/wiki)**
