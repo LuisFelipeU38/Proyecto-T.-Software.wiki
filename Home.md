@@ -7,7 +7,7 @@ Integrantes:
  * David Londono Sanchez.
  * Julio Cesar Posada.
 
-**[Entregable](link) Índice**
+**[Entregable](link)**
 
 **[Guía estilo de programación](link)**
 
