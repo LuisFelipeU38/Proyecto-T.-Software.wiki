@@ -5,4 +5,4 @@
 * Diagrama de clases:
 * Diagrama de arquitectura:
 
-**[Home]() Volver a la wiki**
+**Volver a la wiki [Home]()**
