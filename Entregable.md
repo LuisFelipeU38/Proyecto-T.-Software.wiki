@@ -1,4 +1,4 @@
-#Entregable 1, Arquitectura MVC
+# Entregable 1, Arquitectura MVC
 
 * Logo equipo:
 * Modelo verbal definitivo:
