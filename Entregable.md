@@ -26,6 +26,14 @@ Algunos actores involucrados en el desarrollo de este proyecto:
   - Proveedor de Videojuegos: En algunos casos, puede haber un actor externo que proporciona los videojuegos para la tienda. Esto podría implicar la 
   integración con Apis de proveedores de videojuegos para obtener información sobre los productos, precios, etc.
 
+Algunos beneficios:
+
+  - Nuestra propuesta para una tienda de videojuegos en Django ofrece una serie de beneficios significativos tanto para los usuarios como para el equipo 
+  administrativo. Los usuarios disfrutarán de una experiencia de compra en línea conveniente y segura, con acceso a una amplia variedad de productos y 
+  una interfaz de usuario intuitiva que facilita la navegación y la realización de compras. Además, la gestión eficiente del contenido por parte del 
+  equipo administrativo garantiza que la tienda esté constantemente actualizada con nuevos productos y precios precisos, proporcionando una experiencia 
+  fluida y satisfactoria para todos los usuarios.
+
 * Diagrama de clases:
 * Diagrama de arquitectura:
 
