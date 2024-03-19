@@ -5,4 +5,4 @@
 * Diagrama de clases:
 * Diagrama de arquitectura:
 
-**Volver a la wiki [Home]()**
+**Volver a la wiki [Home](https://github.com/LuisFelipeU38/Proyecto-T.-Software/wiki)**
