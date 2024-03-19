@@ -7,7 +7,7 @@ Integrantes:
  * David Londono Sanchez.
  * Julio Cesar Posada.
 
-**[Entregable](link)**
+**[Entregable](https://github.com/LuisFelipeU38/Proyecto-T.-Software/wiki/Entregable)**
 
 **[Guía estilo de programación](link)**
 
