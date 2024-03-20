@@ -6,4 +6,4 @@ Hasta el momento tenemos dos funcionalidades interesantes. Se actualizará esta 
 * Después de redirigir al usuario, el login se encargará de autenticarlo y redirigirlo a la página profile.
 [![0484ac13-d657-4d58-a77c-013b28e5cbbe.jpg](https://i.postimg.cc/DzvGtWFY/0484ac13-d657-4d58-a77c-013b28e5cbbe.jpg)](https://postimg.cc/v4KDnZ4W)
 
-**[Entregable](https://github.com/LuisFelipeU38/Proyecto-T.-Software/wiki/Home)**
+**[Home](https://github.com/LuisFelipeU38/Proyecto-T.-Software/wiki/Home)**
