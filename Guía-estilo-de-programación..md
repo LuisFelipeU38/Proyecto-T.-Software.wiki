@@ -5,8 +5,8 @@ Evitar nombres genéricos y abreviaturas: Los nombres como x, temp, var, etc., n
 Dejar líneas en blanco entre funciones para diferenciarlas, longitud de línea máxima de 200 caracteres para que sea mas fácil de leer.
 Comentar cada línea de código para explicar que hace.
 
-*Reglas de programación. 
-*Modelos
+* Reglas de programación. 
+* Modelos
 Nombres de modelos descriptivos: Los nombres de los modelos deben ser descriptivos y reflejar la entidad que representan en la base de datos, por ejemplo, Juego, Usuario, Carrito, etc.
 Campos y relaciones explícitas: Define campos y relaciones de forma explícita y clara en tus modelos, evitando nombres genéricos como campo1, campo2, etc.
 Utilizar migraciones: Cada vez que se realice un cambio en los modelos, genera y aplica migraciones para mantener la consistencia de la base de datos.
