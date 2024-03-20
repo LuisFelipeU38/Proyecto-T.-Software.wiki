@@ -9,6 +9,6 @@ Integrantes:
 
 **[Entregable](https://github.com/LuisFelipeU38/Proyecto-T.-Software/wiki/Entregable)**
 
-**[Guía estilo de programación](link)**
+**[Guía estilo de programación](https://github.com/LuisFelipeU38/Proyecto-T.-Software/wiki/Gu%C3%ADa-estilo-de-programaci%C3%B3n.)**
 
 **[Reglas de programación](link)**
