@@ -6,6 +6,6 @@ Dejar líneas en blanco entre funciones para diferenciarlas, longitud de línea 
 Comentar cada línea de código para explicar que hace. 
 
 Aperturas de clases o funciones en la misma linea y no la siguiente, Ejemplo: CrearCarrito(){  .
-                                                                              }
+                                                                              
 
 **Volver a la wiki [Home](https://github.com/LuisFelipeU38/Proyecto-T.-Software/wiki)**
