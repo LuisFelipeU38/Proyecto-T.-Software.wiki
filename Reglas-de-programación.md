@@ -8,3 +8,5 @@ Funciones de vista claras y concisas: Cada función de vista debe tener una úni
 Extender plantillas base: Todas las plantillas deben extender de una plantilla base común para mantener la consistencia en la apariencia y la estructura del sitio.
 Utilizar bloques y herencia de plantillas: Utiliza bloques en la plantilla base para permitir la personalización y la sobreescritura en plantillas específicas.
 Evitar lógica de negocio en las plantillas: Las plantillas deben limitarse a la presentación de datos y no deben contener lógica de negocio compleja.
+* Direcciones
+Usar nombres descriptivos, asignar nombres descriptivos a los archivos de URLs para que sea fácil entender su propósito.
