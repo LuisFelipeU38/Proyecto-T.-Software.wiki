@@ -1,4 +1,3 @@
-* Reglas de programación. 
 * Modelos
 Nombres de modelos descriptivos: Los nombres de los modelos deben ser descriptivos y reflejar la entidad que representan en la base de datos, por ejemplo, Juego, Usuario, Carrito, etc.
 Campos y relaciones explícitas: Define campos y relaciones de forma explícita y clara en tus modelos, evitando nombres genéricos como campo1, campo2, etc.
